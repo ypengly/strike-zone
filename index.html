@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Strike Zone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head><body>
+<canvas id="c"></canvas>
+<div id="hud" hidden>
+<div id="top"><div id="info"></div><div><button id="bp" class="alt" aria-label="Pause">II</button><button id="br" class="alt" aria-label="Restart">Restart</button></div></div>
+<div id="hint"></div><div id="msg"></div>
+<div id="meters"><label>Power<i><b id="pw"></b></i></label><label>Spin<i><b id="sn"></b></i></label><label>Ball position<input id="pos" type="range" min="-40" max="40" value="0"></label></div>
+<div id="sb"></div></div>
+<div id="ov" class="on"><div class="pan"><h2>Loading…</h2></div></div>
+<script type="module" src="/src/main.ts"></script>
+</body></html>
